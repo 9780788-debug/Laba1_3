@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Program3/Program3CS.csproj" />
+  <Project Path="Program3CPP/Program3CPP.vcxproj" />
+</Solution>
